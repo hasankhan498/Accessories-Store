@@ -42,6 +42,11 @@
         <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
         <span class="cart-badge">2</span>
       </button>
+      <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+        <svg viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
     </div>
   </nav>
    <!-- video section -->
@@ -501,6 +506,13 @@
       } else {
         navbar.classList.remove('scrolled');
       }
+    });
+
+    // ===== NAVBAR TOGGLE =====
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
     });
 
     // ===== SCROLL REVEAL ANIMATION =====
